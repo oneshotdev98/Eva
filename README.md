@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # SesameAI TTS API
 
 A FastAPI-based Text-to-Speech API using SesameAI's models, with support for custom voice samples and LLM integration.
